@@ -17,12 +17,12 @@ You are a new data analyst at a film studio, and the marketing team wants an evi
 |---|---|
 | `Hook.pdf` | One-page scenario that introduces the case study |
 | `Rubric.pdf` | What you will produce and how it will be assessed |
-| `rotten_tomatoes_data_with_vars.zip` | Cleaned dataset (zipped): 120,622 Rotten Tomatoes critic reviews from 2021-01-01 onward |
+| `DATA/rotten_tomatoes_data_with_vars.zip` | Cleaned dataset (zipped): 120,622 Rotten Tomatoes critic reviews from 2021-01-01 onward |
 | `SCRIPTS/movie-review_code.ipynb` | Analysis notebook: variable creation, exploratory analysis, regression model and model testing |
 | `SUPPLEMENTAL MATERIALS/` | Background readings (see [References](#references)) |
 | `README.md` | This file |
 
-The data is zipped because the unzipped CSV (about 47 MB) is too large for GitHub's 25 MB browser upload limit.
+The data is zipped because the unzipped CSV (about 40 MB) is too large for GitHub's 25 MB browser upload limit.
 
 ---
 
@@ -31,7 +31,7 @@ The data is zipped because the unzipped CSV (about 47 MB) is too large for GitHu
 **Source:** [Massive Rotten Tomatoes Movies & Reviews](https://www.kaggle.com/datasets/andrezaza/clapper-massive-rotten-tomatoes-movies-and-reviews) by andrezaza on Kaggle, scraped from Rotten Tomatoes in April 2023.
 **License:** CC0: Public Domain.
 
-The dataset in this repo has already been cleaned and filtered to critic reviews from 2021 onward. The columns you will use are:
+The dataset in this repo has already been cleaned and filtered to critic reviews from 2021 onward. It does not include the model variables yet; you create those in the notebook. The columns you will start from are:
 
 | Column | Meaning |
 |---|---|
@@ -46,13 +46,13 @@ The dataset in this repo has already been cleaned and filtered to critic reviews
 You need a Google account to use [Google Colab](https://colab.research.google.com/). Nothing has to be installed on your computer.
 
 1. **Fork this repository** to your own GitHub account. You'll do all of your work in your fork.
-2. Download `rotten_tomatoes_data_with_vars.zip` from the repo. **Do not unzip it.**
+2. Download `rotten_tomatoes_data_with_vars.zip` from the repo's `DATA/` folder. **Do not unzip it.**
 3. Download `SCRIPTS/movie-review_code.ipynb` and open it in Colab (*File → Upload notebook*).
 4. Choose *Runtime → Run all*.
 5. When Section 1 opens a file picker, upload `rotten_tomatoes_data_with_vars.zip`.
 6. Wait for the notebook to finish. The grade-level step in Section 2 takes a minute or two. When prompted, allow Colab to download files. You will get `rotten_tomatoes_data_with_vars.csv` and `OUTPUT.zip`.
 7. Put the results in your fork, as the rubric requires:
-   - Create a `DATA/` folder and move `rotten_tomatoes_data_with_vars.csv` into it.
+   - Move `rotten_tomatoes_data_with_vars.csv` into the `DATA/` folder, next to the zip.
    - Create an `OUTPUT/` folder and put the contents of `OUTPUT.zip` (5 PNGs and 9 CSVs) in it.
 8. Write `Reflection.txt` (see the rubric for the questions) and add it at the top level of your fork.
 
@@ -63,7 +63,8 @@ The notebook installs `textstat` itself. Everything else it uses (pandas, numpy,
 ```
 your-fork/
 ├── DATA/
-│   └── rotten_tomatoes_data_with_vars.csv
+│   ├── rotten_tomatoes_data_with_vars.zip   (already there)
+│   └── rotten_tomatoes_data_with_vars.csv   (your output)
 ├── OUTPUT/
 │   ├── (5 .png graphs)
 │   └── (9 .csv tables)
