@@ -1,6 +1,6 @@
 # Review Complexity and Critic Polarization on Rotten Tomatoes
 
-**Case study question:** When a critic writes a longer, harder-to-read review, is the score more polarized (a rave or a rant) or more measured (closer to the middle)?
+**Case study question:** When a critic writes a longer, harder-to-read review, is the score more polarized or more measured?
 
 You are a new data analyst at a film studio, and the marketing team wants an evidence-backed answer. You'll build a multiple linear regression model that connects how a review is written (its length and readability) to how extreme its score is. Then you'll test whether the pattern holds up on reviews the model has never seen.
 
